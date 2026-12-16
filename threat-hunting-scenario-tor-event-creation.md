@@ -77,7 +77,7 @@ DeviceFileEvents
 ## Created By:
 - **Author Name**: Marcus Jennings
 - **Author Contact**: [https://www.linkedin.com/in/marcus-jennings/]
-- **Date**: January 22, 2025
+- **Date**: November 22, 2024
 
 ## Validated By:
 - **Reviewer Name**: 
@@ -94,4 +94,4 @@ DeviceFileEvents
 ## Revision History:
 | **Version** | **Changes**                   | **Date**         | **Modified By**   |
 |-------------|-------------------------------|------------------|-------------------|
-| 1.0         | Initial draft                  | `January  22, 2024`  | `Marcus Jennings`   
+| 1.0         | Initial draft                  | `November 22, 2024`  | `Marcus Jennings`   
